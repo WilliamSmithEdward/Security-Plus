@@ -26,7 +26,7 @@ without help.
 ### 1. General Security Concepts (16%) - in progress
 
 - CIA triad - covered in session 1, not yet verified
-- Control categories and types
+- Control categories and types - covered in session 1, not yet verified
 - AAA, non-repudiation, zero trust
 - Change management and its security impact
 - Cryptography: symmetric, asymmetric, hashing, PKI, certificates

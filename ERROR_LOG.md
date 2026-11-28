@@ -20,8 +20,7 @@ reworded.
 
 | # | Date | Session | Domain | Question | Answer given | Correct answer | Cause | Re-tested | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-
-No entries to date.
+| 1 | 2026-11-27 | 1 | 1 | Why is a backup an availability control and not a confidentiality control? | Stated that backup data needs the same level of control as production data, since access to it can be as damaging or more so. | A backup restores access to data after loss, which is availability. It does not limit who can see the data. | Partial. A correct related point was made, but the question asked was not answered: the purpose of a backup was never stated. | Not yet | Open |
 
 ## Recurring Patterns
 

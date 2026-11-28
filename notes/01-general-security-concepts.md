@@ -47,3 +47,49 @@ mathematics applied to data, and they are frequently mixed up. Encryption
 hides the content and can be reversed with a key. Hashing produces a
 fingerprint of the content that reveals whether it changed, and cannot be
 reversed. Both are covered in detail later in this domain.
+
+A backup supports availability, because its purpose is to restore data that
+was lost or damaged. It does nothing for confidentiality. It creates another
+copy of the data, and that copy needs its own confidentiality controls, such
+as encryption and restricted access.
+
+## 1.2 Security Control Categories and Types
+
+Taught in [session 1](../sessions/001-orientation-cia-triad.md).
+
+Every control is classified on two independent axes. The category describes
+how the control is implemented. The type describes what the control does.
+
+### Categories: how it is implemented
+
+| Category | Implemented by | Examples |
+| --- | --- | --- |
+| Technical | Hardware or software | Firewall, encryption, antivirus, login system |
+| Managerial | Management decisions and documents | Security policy, risk assessment, vendor review |
+| Operational | People carrying out day-to-day procedures | Security guard, awareness training, log review by staff |
+| Physical | Something tangible that restricts physical access | Fence, lock, badge reader, camera |
+
+### Types: what it does
+
+| Type | Purpose | Examples |
+| --- | --- | --- |
+| Preventive | Stops an incident from happening | Door lock, firewall rule |
+| Deterrent | Discourages an attempt without blocking it | Warning sign, visible camera |
+| Detective | Identifies an incident during or after the fact | Intrusion detection system, log review, motion sensor |
+| Corrective | Repairs the damage after an incident | Restoring from backup, applying a patch after a breach |
+| Compensating | Substitutes for a primary control that cannot be used | Isolating a system that cannot be patched |
+| Directive | Instructs people how to behave | Policy, "authorised personnel only" sign |
+
+### Applying both axes
+
+A control has one category and may have more than one type. A door lock is
+physical and preventive. A visible camera is physical, and is both a
+deterrent (people see it) and detective (it records what happened).
+
+The distinction between preventive and deterrent is tested often. A
+preventive control makes the action impossible or much harder. A deterrent
+leaves the action possible and changes the person's willingness to try.
+
+Restoring from a backup is a corrective control, which connects this lesson
+to the previous one: corrective controls are how availability is recovered
+after it has been lost.

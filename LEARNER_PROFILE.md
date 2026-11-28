@@ -18,14 +18,21 @@ None recorded to date.
 
 ## Observations
 
-None recorded to date. The first observations will come from the session 1
-check questions.
+Each observation rests on the evidence cited and is provisional until it
+recurs.
+
+| Date | Session | Observation | Evidence | Confidence |
+| --- | --- | --- | --- | --- |
+| 2026-11-27 | 1 | Single-concept classification is quick and accurate after one short explanation. | 3 of 3 scenario questions on the CIA triad correct. | Low: three easy questions |
+| 2026-11-27 | 1 | On an open-ended question, reasoned forward to a consequence (backups need protecting) and left the question as asked unanswered. | Lesson 1.1, question 4. | Low: one instance |
 
 ## Adjustments
 
 | Date | Change | Evidence | Outcome |
 | --- | --- | --- | --- |
 | 2026-11-27 | Withdrew the planned baseline assessment and began from first principles. | Learner asked to start from zero before answering any baseline question. | Pending |
+| 2026-11-27 | Raised the difficulty: questions now require two classifications at once, and more material is covered per lesson. | 3 of 3 single-step questions correct in lesson 1.1. | Pending |
+| 2026-11-27 | Open-ended questions now state how many parts the answer needs. | Lesson 1.1, question 4 answered one part of a two-part question. | Pending |
 
 ## Current Approach
 

@@ -1,16 +1,18 @@
-# Session 1: Orientation and the CIA Triad
+# Session 1: Orientation, the CIA Triad, and Security Controls
 
 | | |
 | --- | --- |
 | Date | 2026-11-27 |
 | Domain | 1. General Security Concepts |
-| Status | Check questions issued; answers pending |
+| Status | Lesson 1.1 assessed; lesson 1.2 check questions issued, answers pending |
 | Notes | [notes/01-general-security-concepts.md](../notes/01-general-security-concepts.md) |
 
 ## Summary
 
 The repository and tracking documents were established, the target exam was
-confirmed as SY0-801, and the first concept was taught: the CIA triad.
+confirmed as SY0-801, and two concepts were taught: the CIA triad and the
+classification of security controls. On the CIA triad, three of four check
+questions were answered correctly and one was assessed as partial.
 
 ## Record of Events
 
@@ -23,6 +25,9 @@ confirmed as SY0-801, and the first concept was taught: the CIA triad.
    answers were given, so no starting level was measured.
 4. Lesson 1.1, the CIA triad, was delivered and four check questions were
    issued.
+5. The four check questions were answered and assessed.
+6. Lesson 1.2, security control categories and types, was delivered and five
+   check questions were issued.
 
 ## Withdrawn Baseline Questions
 
@@ -37,21 +42,49 @@ relevant domains have been covered.
 | 4 | 4 | What is the difference between a vulnerability scan and a penetration test? |
 | 5 | 5 | What do RTO and RPO measure, and how do they differ? |
 
-## Check Questions: Lesson 1.1
+## Lesson 1.1: The CIA Triad
 
-Answered from memory, without reference to the notes.
+Answers are recorded as given.
+
+| # | Question | Answer given | Expected | Result |
+| --- | --- | --- | --- | --- |
+| 1 | Ransomware encrypts a hospital's patient records and staff cannot open them. Which part of the CIA triad is most affected? | Availability | Availability | Correct |
+| 2 | An employee forwards a customer list to a personal email account. Which part is affected? | Confidentiality | Confidentiality | Correct |
+| 3 | An attacker changes the amount on a pending bank transfer from 100 to 10,000. Which part is affected? | Integrity | Integrity | Correct |
+| 4 | In your own words: why is a backup an availability control and not a confidentiality control? | "I would imagine the backup data is subject to the same level of control as the production data, access to backup data can be just as damaging or more so." | A backup exists so that data can be restored and used again after loss or damage, which is availability. It does nothing to restrict who can see the data, and it adds a further copy that must itself be protected. | Partial |
+
+### Assessment
+
+Score: 3 correct, 1 partial, of 4.
+
+Questions 1 to 3 were answered correctly and without hesitation. The
+classification method is in place.
+
+Question 4 was assessed as partial. The answer makes a correct and useful
+point: a backup holds the same data as production and needs the same
+confidentiality protection. It does not state what the question asked for,
+which is why a backup counts as an availability control, namely that its
+purpose is restoring access to data after loss. The answer addressed the
+second half of the question and not the first. Logged as entry 1 in the
+[error log](../ERROR_LOG.md).
+
+## Lesson 1.2: Security Control Categories and Types
+
+Answered from memory, without reference to the notes. Each answer should give
+the category and the type where both are asked for.
 
 | # | Question |
 | --- | --- |
-| 1 | Ransomware encrypts a hospital's patient records and staff cannot open them. Which part of the CIA triad is most affected? |
-| 2 | An employee forwards a customer list to a personal email account. Which part is affected? |
-| 3 | An attacker changes the amount on a pending bank transfer from 100 to 10,000. Which part is affected? |
-| 4 | In your own words: why is a backup an availability control and not a confidentiality control? |
+| 1 | A fence around a data centre. Category and type? |
+| 2 | An analyst reviews last week's logs and finds evidence of an intruder. What type of control is the log review? |
+| 3 | A server runs software that can no longer be patched. The company moves it to an isolated network segment. What type of control is the isolation? |
+| 4 | An acceptable use policy that every employee must sign. Category and type? |
+| 5 | A security guard at the front desk. Give the category, name at least two types the guard provides, and explain each in a sentence. |
 
-## Answers
+### Answers
 
 Pending.
 
-## Assessment
+### Assessment
 
 Pending.

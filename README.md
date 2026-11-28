@@ -66,7 +66,7 @@ the final exam objectives. See [ROADMAP.md](ROADMAP.md).
 
 | # | Date | Topic | Record |
 | --- | --- | --- | --- |
-| 1 | 2026-11-27 | Orientation; the CIA triad | [001](sessions/001-orientation-cia-triad.md) |
+| 1 | 2026-11-27 | Orientation; the CIA triad; security control categories and types | [001](sessions/001-orientation-cia-triad.md) |
 
 ## Sources and Attribution
 
