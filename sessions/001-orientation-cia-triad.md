@@ -28,6 +28,8 @@ questions were answered correctly and one was assessed as partial.
 5. The four check questions were answered and assessed.
 6. Lesson 1.2, security control categories and types, was delivered and five
    check questions were issued.
+7. Before answering the lesson 1.2 questions, the learner returned to lesson
+   1.1 question 4 and gave a fuller answer.
 
 ## Withdrawn Baseline Questions
 
@@ -67,6 +69,26 @@ which is why a backup counts as an availability control, namely that its
 purpose is restoring access to data after loss. The answer addressed the
 second half of the question and not the first. Logged as entry 1 in the
 [error log](../ERROR_LOG.md).
+
+### Follow-up on Question 4
+
+After the assessment and the correction, the learner expanded on the answer:
+
+> "because it mitigates the risk of data being unavailable. a backup policy /
+> process describes the remediation plan in case data becomes suddenly
+> unavailable, but does not necessarily govern how the data is secured, which
+> is a separate but adjacent lens to view info security through"
+
+This is correct and complete. It states the purpose of a backup
+(availability), states what a backup does not do (govern how the data is
+secured), and separates the two concerns. It was given after the correct
+answer had been shown, so the original result stands as partial and the
+error log entry stays open until the concept is answered unaided in a later
+session. The follow-up is recorded on the entry.
+
+The answer also distinguishes the backup policy from the backup itself, which
+maps onto lesson 1.2: the policy is a managerial control, and restoring from
+the backup is a corrective one.
 
 ## Lesson 1.2: Security Control Categories and Types
 
