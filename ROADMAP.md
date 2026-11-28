@@ -23,10 +23,11 @@ Status key: not started, in progress, covered, verified. "Covered" means it
 was taught. "Verified" means it was answered correctly in a later session
 without help.
 
-### 1. General Security Concepts (16%) - not started
+### 1. General Security Concepts (16%) - in progress
 
+- CIA triad - covered in session 1, not yet verified
 - Control categories and types
-- CIA triad, AAA, non-repudiation, zero trust
+- AAA, non-repudiation, zero trust
 - Change management and its security impact
 - Cryptography: symmetric, asymmetric, hashing, PKI, certificates
 
@@ -71,5 +72,7 @@ read.
 
 ## Order of study
 
-Not fixed yet. It will be set after the baseline check in session 1, starting
-from the weakest heavily weighted areas.
+Domains are taken in numerical order, 1 through 5. Study begins on the
+assumption of no prior knowledge, and Domain 1 supplies the vocabulary the
+other four depend on. The order will be revisited if the error log shows a
+reason to change it.
